@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.canvas.Canvas?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="controller.GameController"
+            prefWidth="1280"
+            prefHeight="720">
+
+    <Canvas fx:id="canvas"
+            width="1280"
+            height="720"
+            AnchorPane.topAnchor="0"
+            AnchorPane.bottomAnchor="0"
+            AnchorPane.leftAnchor="0"
+            AnchorPane.rightAnchor="0"/>
+
+    <VBox fx:id="lojaPanel"
+    
+          spacing="12"
+          prefWidth="360"
+          prefHeight="430"
+          style="-fx-background-color: rgba(0,0,0,0.90); -fx-border-color: white; -fx-padding: 20;"
+          AnchorPane.topAnchor="120"
+          AnchorPane.leftAnchor="460"
+          visible="false"
+          managed="false">
+
+        <Label text="Loja do Iberê" style="-fx-text-fill: white; -fx-font-size: 26px;"/>
+        <Label fx:id="lojaMoedasLabel" text="Moedas: 0" style="-fx-text-fill: white; -fx-font-size: 16px;"/>
+        <Label fx:id="lojaStatusLabel" text="Escolha uma opção." style="-fx-text-fill: lightgreen; -fx-font-size: 14px;"/>
+        
+        <Button text="Comprar Madeira - 5 moedas" onAction="#comprarMadeira"/>
+        <Button text="Comprar Pedra - 8 moedas" onAction="#comprarPedra"/>
+        <Button text="Comprar Metal - 20 moedas" onAction="#comprarMetal"/>
+        <Button text="Comprar Poção - 30 moedas" onAction="#comprarPocao"/>
+        <Button text="Vender Blood Bleyed - 25 moedas" onAction="#venderBloodBleyed"/>
+        <Button text="Comprar Espada Enferrujada - 100 moedas" onAction="#comprarEspadaFXML"/>
+        <Button text="Comprar Capacete de Couro - 40 moedas" onAction="#comprarCapaceteCouro"/>
+        <Button text="Comprar Peitoral Simples - 70 moedas" onAction="#comprarPeitoralSimples"/>
+        <Button text="Comprar Botas de Caçador - 50 moedas" onAction="#comprarBotasCacador"/>
+        <Button text="Fechar Loja" onAction="#fecharLoja"/>
+    </VBox>
+    
+    <VBox fx:id="pausePanel"
+      spacing="12"
+      prefWidth="360"
+      prefHeight="360"
+      style="-fx-background-color: rgba(0,0,0,0.92); -fx-border-color: white; -fx-padding: 20;"
+      AnchorPane.topAnchor="160"
+      AnchorPane.leftAnchor="460"
+      visible="false"
+      managed="false">
+
+    <Label text="PAUSADO"
+           style="-fx-text-fill: white; -fx-font-size: 28px;" />
+
+    <Button text="Continuar" onAction="#continuarJogo"/>
+    <Button text="Opções" onAction="#abrirOpcoes"/>
+    <Button text="Salvar" onAction="#salvarJogo"/>
+    <Button text="Sair e Salvar" onAction="#sairESalvar"/>
+    <Button text="Sair sem Salvar" onAction="#sairSemSalvar"/>
+
+</VBox>
+
+</AnchorPane>
