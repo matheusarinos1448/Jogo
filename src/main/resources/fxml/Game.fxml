@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.canvas.Canvas?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="controller.GameController"
+            prefWidth="1280"
+            prefHeight="720">
+
+    <Canvas fx:id="canvas"
+            width="1280"
+            height="720"
+            AnchorPane.topAnchor="0"
+            AnchorPane.bottomAnchor="0"
+            AnchorPane.leftAnchor="0"
+            AnchorPane.rightAnchor="0"/>
+
+    <VBox fx:id="lojaPanel"
+          spacing="10"
+          prefWidth="450"
+          prefHeight="560"
+          style="-fx-background-color: linear-gradient(to bottom, rgba(18,18,24,0.98), rgba(8,8,12,0.98)); -fx-background-radius: 20; -fx-border-color: #B53A3A; -fx-border-width: 2.5; -fx-border-radius: 20; -fx-padding: 24;"
+          AnchorPane.topAnchor="80"
+          AnchorPane.leftAnchor="415"
+          visible="false"
+          managed="false">
+
+        <Label text="Loja do Iberê" style="-fx-text-fill: white; -fx-font-size: 30px; -fx-font-weight: bold;"/>
+        <Label text="Compre suprimentos, equipamentos e negocie recursos raros." wrapText="true" style="-fx-text-fill: #D6D6D6; -fx-font-size: 14px;"/>
+        <Label fx:id="lojaMoedasLabel" text="Moedas: 0" style="-fx-text-fill: #FFD277; -fx-font-size: 17px; -fx-font-weight: bold;"/>
+        <Label fx:id="lojaStatusLabel" text="Escolha uma opção." wrapText="true" style="-fx-text-fill: #9DE38E; -fx-font-size: 14px;"/>
+        
+        <Button text="Madeira — 5 moedas" onAction="#comprarMadeira" style="-fx-background-color: #2B2F39; -fx-text-fill: white; -fx-font-size: 15px; -fx-background-radius: 12; -fx-padding: 10 14;"/>
+        <Button text="Pedra — 8 moedas" onAction="#comprarPedra" style="-fx-background-color: #2B2F39; -fx-text-fill: white; -fx-font-size: 15px; -fx-background-radius: 12; -fx-padding: 10 14;"/>
+        <Button text="Metal — 20 moedas" onAction="#comprarMetal" style="-fx-background-color: #2B2F39; -fx-text-fill: white; -fx-font-size: 15px; -fx-background-radius: 12; -fx-padding: 10 14;"/>
+        <Button text="Poção de Vida — 30 moedas" onAction="#comprarPocao" style="-fx-background-color: #2B2F39; -fx-text-fill: white; -fx-font-size: 15px; -fx-background-radius: 12; -fx-padding: 10 14;"/>
+        <Button text="Vender Blood Bleyed — 25 moedas" onAction="#venderBloodBleyed" style="-fx-background-color: #243226; -fx-text-fill: white; -fx-font-size: 15px; -fx-background-radius: 12; -fx-padding: 10 14;"/>
+        <Button text="Espada Enferrujada — 100 moedas" onAction="#comprarEspadaFXML" style="-fx-background-color: #352828; -fx-text-fill: white; -fx-font-size: 15px; -fx-background-radius: 12; -fx-padding: 10 14;"/>
+        <Button text="Capacete de Couro — 40 moedas" onAction="#comprarCapaceteCouro" style="-fx-background-color: #352828; -fx-text-fill: white; -fx-font-size: 15px; -fx-background-radius: 12; -fx-padding: 10 14;"/>
+        <Button text="Peitoral Simples — 70 moedas" onAction="#comprarPeitoralSimples" style="-fx-background-color: #352828; -fx-text-fill: white; -fx-font-size: 15px; -fx-background-radius: 12; -fx-padding: 10 14;"/>
+        <Button text="Botas de Caçador — 50 moedas" onAction="#comprarBotasCacador" style="-fx-background-color: #352828; -fx-text-fill: white; -fx-font-size: 15px; -fx-background-radius: 12; -fx-padding: 10 14;"/>
+        <Button text="Fechar Loja" onAction="#fecharLoja" style="-fx-background-color: #9F2E2E; -fx-text-fill: white; -fx-font-size: 16px; -fx-font-weight: bold; -fx-background-radius: 12; -fx-padding: 10 14;"/>
+        <Label text="Dica: venda Blood Bleyed quando precisar de moedas rápidas." wrapText="true" style="-fx-text-fill: #9AA0AE; -fx-font-size: 13px;"/>
+    </VBox>
+    
+    <VBox fx:id="pausePanel"
+      spacing="14"
+      prefWidth="400"
+      prefHeight="410"
+      style="-fx-background-color: linear-gradient(to bottom, rgba(18,18,24,0.97), rgba(8,8,12,0.97)); -fx-background-radius: 20; -fx-border-color: #B53A3A; -fx-border-width: 2.5; -fx-border-radius: 20; -fx-padding: 26;"
+      AnchorPane.topAnchor="145"
+      AnchorPane.leftAnchor="440"
+      visible="false"
+      managed="false">
+
+    <Label text="PAUSADO"
+           style="-fx-text-fill: white; -fx-font-size: 30px; -fx-font-weight: bold;" />
+
+    <Label text="O tempo para, mas a ilha continua esperando sua próxima decisão."
+           wrapText="true"
+           style="-fx-text-fill: #D6D6D6; -fx-font-size: 14px;" />
+
+    <Button text="Continuar" onAction="#continuarJogo"
+            style="-fx-background-color: #9F2E2E; -fx-text-fill: white; -fx-font-size: 16px; -fx-font-weight: bold; -fx-background-radius: 12; -fx-padding: 10 14;"/>
+    <Button text="Opções" onAction="#abrirOpcoes"
+            style="-fx-background-color: #2B2F39; -fx-text-fill: white; -fx-font-size: 16px; -fx-background-radius: 12; -fx-padding: 10 14;"/>
+    <Button text="Salvar" onAction="#salvarJogo"
+            style="-fx-background-color: #2B2F39; -fx-text-fill: white; -fx-font-size: 16px; -fx-background-radius: 12; -fx-padding: 10 14;"/>
+    <Button text="Sair e Salvar" onAction="#sairESalvar"
+            style="-fx-background-color: #3A2020; -fx-text-fill: white; -fx-font-size: 16px; -fx-background-radius: 12; -fx-padding: 10 14;"/>
+    <Button text="Sair sem Salvar" onAction="#sairSemSalvar"
+            style="-fx-background-color: #1C1F26; -fx-text-fill: #F0F0F0; -fx-font-size: 16px; -fx-background-radius: 12; -fx-padding: 10 14;"/>
+
+    <Label text="ESC fecha o menu de pausa"
+           style="-fx-text-fill: #9AA0AE; -fx-font-size: 13px;" />
+
+</VBox>
+
+</AnchorPane>

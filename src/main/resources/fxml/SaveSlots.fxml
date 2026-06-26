@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane prefHeight="720.0"
+            prefWidth="1280.0"
+            fx:controller="controller.SaveSlotsController"
+            xmlns="http://javafx.com/javafx/13"
+            xmlns:fx="http://javafx.com/fxml"
+            style="-fx-background-color: linear-gradient(to bottom, #030303, #120707, #050505);">
+
+    <Label layoutY="28"
+           prefWidth="1280"
+           alignment="CENTER"
+           text="THE FORGOTTEN ISLAND"
+           style="-fx-text-fill: #f2f2f2;
+                  -fx-font-size: 38px;
+                  -fx-font-weight: bold;" />
+
+    <Label layoutY="80"
+           prefWidth="1280"
+           alignment="CENTER"
+           text="Selecione um slot de save"
+           style="-fx-text-fill: #b7b7b7;
+                  -fx-font-size: 20px;" />
+
+    <HBox AnchorPane.leftAnchor="0.0"
+          AnchorPane.rightAnchor="0.0"
+          layoutY="145"
+          alignment="CENTER"
+          spacing="26">
+
+        <VBox spacing="12" alignment="CENTER">
+            <Button fx:id="slot1Btn" prefWidth="250" prefHeight="430" wrapText="true" />
+            <Button fx:id="deleteSlot1Btn" text="Excluir Slot 1" prefWidth="210" prefHeight="38"
+                    style="-fx-background-color: #2a0808; -fx-border-color: #8a1a1a; -fx-text-fill: white; -fx-font-weight: bold;" />
+        </VBox>
+
+        <VBox spacing="12" alignment="CENTER">
+            <Button fx:id="slot2Btn" prefWidth="250" prefHeight="430" wrapText="true" />
+            <Button fx:id="deleteSlot2Btn" text="Excluir Slot 2" prefWidth="210" prefHeight="38"
+                    style="-fx-background-color: #2a0808; -fx-border-color: #8a1a1a; -fx-text-fill: white; -fx-font-weight: bold;" />
+        </VBox>
+
+        <VBox spacing="12" alignment="CENTER">
+            <Button fx:id="slot3Btn" prefWidth="250" prefHeight="430" wrapText="true" />
+            <Button fx:id="deleteSlot3Btn" text="Excluir Slot 3" prefWidth="210" prefHeight="38"
+                    style="-fx-background-color: #2a0808; -fx-border-color: #8a1a1a; -fx-text-fill: white; -fx-font-weight: bold;" />
+        </VBox>
+
+        <VBox spacing="12" alignment="CENTER">
+            <Button fx:id="slot4Btn" prefWidth="250" prefHeight="430" wrapText="true" />
+            <Button fx:id="deleteSlot4Btn" text="Excluir Slot 4" prefWidth="210" prefHeight="38"
+                    style="-fx-background-color: #2a0808; -fx-border-color: #8a1a1a; -fx-text-fill: white; -fx-font-weight: bold;" />
+        </VBox>
+
+    </HBox>
+
+</AnchorPane>

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="controller.MenuController"
+            prefWidth="1280"
+            prefHeight="720"
+            style="-fx-background-color: linear-gradient(to bottom, #020202, #120606, #050505);">
+
+    <VBox alignment="CENTER"
+          spacing="16"
+          AnchorPane.topAnchor="0.0"
+          AnchorPane.bottomAnchor="0.0"
+          AnchorPane.leftAnchor="0.0"
+          AnchorPane.rightAnchor="0.0">
+
+        <Label text="THE FORGOTTEN ISLAND"
+               style="-fx-text-fill: #f4f4f4;
+                      -fx-font-size: 48px;
+                      -fx-font-weight: bold;
+                      -fx-effect: dropshadow(gaussian, #8b0000, 18, 0.55, 0, 0);" />
+
+        <Label text="Sobreviva. Evolua. Decida o destino de Dravenor."
+               style="-fx-text-fill: #bdbdbd;
+                      -fx-font-size: 18px;" />
+
+        <Button text="JOGAR / SLOTS DE SAVE"
+                onAction="#novoJogo"
+                prefWidth="310"
+                prefHeight="52"
+                style="-fx-background-color: #2b0808;
+                       -fx-border-color: #b02a2a;
+                       -fx-text-fill: white;
+                       -fx-font-size: 16px;
+                       -fx-font-weight: bold;" />
+
+        <Button text="CONTROLES"
+                onAction="#controles"
+                prefWidth="310"
+                prefHeight="46"
+                style="-fx-background-color: #151515;
+                       -fx-border-color: #5a5a5a;
+                       -fx-text-fill: white;
+                       -fx-font-size: 15px;" />
+
+        <Button text="CRÉDITOS"
+                onAction="#creditos"
+                prefWidth="310"
+                prefHeight="46"
+                style="-fx-background-color: #151515;
+                       -fx-border-color: #5a5a5a;
+                       -fx-text-fill: white;
+                       -fx-font-size: 15px;" />
+
+        <Button text="SAIR"
+                onAction="#sair"
+                prefWidth="310"
+                prefHeight="46"
+                style="-fx-background-color: #080808;
+                       -fx-border-color: #4a1111;
+                       -fx-text-fill: #e6e6e6;
+                       -fx-font-size: 15px;" />
+
+        <Label text="Versão polida - JavaFX + PostgreSQL"
+               style="-fx-text-fill: #777777;
+                      -fx-font-size: 13px;" />
+
+    </VBox>
+
+</AnchorPane>
